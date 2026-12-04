@@ -1,10 +1,11 @@
-<h1 align="center">୨ৎ Welcome to my little world!</h1>
+![My Profile Picture](Dreamy%20Welcome%20to%20Bahria%20College.png)
 
+<h1 align="center">୨ৎ Welcome to my little world!</h1>
 <p align="center">
   <i>Code • Dream • Create ♡</i>
 </p>
 
-<p align="center">
+ <p align="center">
   Student at Bahria College Khalid Campus
 </p>
 
